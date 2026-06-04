@@ -334,7 +334,7 @@ Potential enhancements:
 
 **Abdelmenem Elgabry**
 
-Computer Engineer | Biomedical Engineering Researcher
+Software and Systems Engineer | Biomedical Engineering Researcher
 
 ### Areas of Interest
 
